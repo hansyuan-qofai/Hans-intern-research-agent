@@ -1,0 +1,10 @@
+{
+  "cited": "```json\n{\n  \"company_name\": \"American Residential Services\",\n  \"paragraph\": \"American Residential Services (ARS) is the largest provider of heating, ventilation and air conditioning (HVAC) and plumbing maintenance and replacement services for the U.S. residential market [Source: American_Residential_Services.md — \\\"American Residential Services is the nation's largest provider of heating, ventilation and air conditioning (\\\"HVAC\\\") and plumbing maintenance and replacement services predominantly for the U.S. residential market\\\"]. The company employs over 6,000 people, including more than 2,500 skilled technicians, and completes approximately 1.2 million customer visits per year [Source: American_Residential_Services.md — \\\"completes 1.2 million customer visits per year and employs over 6,000 employees, including over 2,500 skilled technicians\\\"]. Headquartered in Memphis, Tennessee, ARS operates a network of more than 70 locally managed service centers across 23 states [Source: American_Residential_Services.md — \\\"headquartered in Memphis, Tennessee and operates a network of more than 70 locally managed service centers across 23 states\\\"]. GI Partners made its initial investment in October 2020, serving as lead investor, and the investment remains current [Source: American_Residential_Services.md — \\\"Initial Investment Date: October 2020 / GI Role: Lead Investor / Status: Current\\\"]. In a notable subsequent development, GI Partners joined Charlesbank Capital Partners to accelerate growth at the company [Source: American_Residential_Services.md — \\\"GI Partners Joins Charlesbank Capital Partners to Accelerate Growth at American Residential Services\\\"].\",\n  \"sources_used\": [\n    {\n      \"type\": \"portfolio_file\",\n      \"identifier\": \"American_Residential_Services.md\"\n    }\n  ],\n  \"tier_reached\": 1\n}\n```",
+  "manifest": [
+    {
+      "identifier": "American_Residential_Services.md",
+      "source_category": "official"
+    }
+  ],
+  "company_name": "American Residential Services"
+}

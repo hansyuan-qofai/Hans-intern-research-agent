@@ -1,0 +1,10 @@
+{
+  "cited": "```json\n{\n  \"company_name\": \"Valet Living\",\n  \"paragraph\": \"Valet Living is the largest national provider of doorstep waste collection and value-added amenity services to the multi-family residential industry [Source: Valet_Living.md — \"Valet Living is the largest national provider of doorstep waste collection and other value-added amenity services to the multi-family residential industry\"], serving 1.6 million units across 40 states [Source: Valet_Living.md — \"serving 1.6 million units across 40 states\"]. Headquartered in Tampa, Florida [Source: Valet_Living.md — \"The company is headquartered in Tampa, Florida\"], the company supplements its core waste collection offering with apartment turn services and a suite of residential concierge and on-demand options including housekeeping, dog walking, and dry cleaning [Source: Valet_Living.md — \"Valet Living also offers apartment turns along with a range of residential concierge and on-demand services such as housekeeping, dog walking, and dry cleaning\"]. GI Partners completed the acquisition of Valet Living in November 2020 [Source: Valet_Living.md — \"Initial Investment Date: November 2020\"], acting as sole investor in the transaction [Source: Valet_Living.md — \"GI Role: Sole Investor\"]. The investment remains active as of the date of this profile [Source: Valet_Living.md — \"Status: Current\"]. No additional developments regarding acquisitions, partnerships, growth milestones, or leadership changes are present in the available source material.\",\n  \"sources_used\": [\n    {\n      \"type\": \"portfolio_file\",\n      \"identifier\": \"Valet_Living.md\"\n    }\n  ],\n  \"tier_reached\": 1\n}\n```",
+  "manifest": [
+    {
+      "identifier": "Valet_Living.md",
+      "source_category": "official"
+    }
+  ],
+  "company_name": "Valet Living"
+}

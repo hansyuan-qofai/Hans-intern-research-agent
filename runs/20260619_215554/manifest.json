@@ -1,0 +1,1525 @@
+{
+  "run_dir": "/Users/hansy/Desktop/Hans-intern-research-agent/runs/20260619_215554",
+  "subagents": [
+    {
+      "name": "portfolio-discoverer",
+      "stage": 1,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:55:54.571022"
+    },
+    {
+      "name": "firm-profiler",
+      "stage": 1,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:55:54.571340"
+    },
+    {
+      "name": "portfolio-discoverer",
+      "stage": 1,
+      "status": "done",
+      "duration_s": 0.0,
+      "note": "23 companies",
+      "timestamp": "2026-06-19T21:55:54.571486"
+    },
+    {
+      "name": "firm-profiler",
+      "stage": 1,
+      "status": "done",
+      "duration_s": 35.64,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:30.212474"
+    },
+    {
+      "name": "portco-profiler[Access]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:30.213758"
+    },
+    {
+      "name": "portco-profiler[Aras]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:30.214280"
+    },
+    {
+      "name": "portco-profiler[Atlas Technical Consultants]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:30.213964"
+    },
+    {
+      "name": "portco-profiler[Clinical Ink]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:30.214026"
+    },
+    {
+      "name": "portco-profiler[American Residential Services]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:30.213867"
+    },
+    {
+      "name": "portco-profiler[Access]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 6.11,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:36.320643"
+    },
+    {
+      "name": "portco-profiler[Daxko]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:36.321960"
+    },
+    {
+      "name": "portco-profiler[Aras]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 6.43,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:36.648420"
+    },
+    {
+      "name": "portco-profiler[Doxim]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:36.649800"
+    },
+    {
+      "name": "portco-profiler[American Residential Services]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 7.6,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:37.812218"
+    },
+    {
+      "name": "portco-profiler[Egnyte]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:37.813185"
+    },
+    {
+      "name": "portco-profiler[Daxko]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 6.16,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:42.479814"
+    },
+    {
+      "name": "portco-profiler[Euna Solutions]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:42.480414"
+    },
+    {
+      "name": "portco-profiler[Doxim]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 5.88,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:42.528299"
+    },
+    {
+      "name": "portco-profiler[Far Niente]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:42.528798"
+    },
+    {
+      "name": "portco-profiler[Atlas Technical Consultants]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 13.65,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:43.859581"
+    },
+    {
+      "name": "portco-profiler[Flexential]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:43.860954"
+    },
+    {
+      "name": "portco-profiler[Clinical Ink]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 16.77,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:46.981918"
+    },
+    {
+      "name": "portco-profiler[HES Facilities Management]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:46.983626"
+    },
+    {
+      "name": "portco-profiler[Egnyte]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 10.7,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:48.517550"
+    },
+    {
+      "name": "portco-profiler[Insurity]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:48.519554"
+    },
+    {
+      "name": "portco-profiler[Far Niente]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 6.91,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:49.435634"
+    },
+    {
+      "name": "portco-profiler[MRI Software]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:49.437243"
+    },
+    {
+      "name": "portco-profiler[Insurity]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 7.36,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:55.879555"
+    },
+    {
+      "name": "portco-profiler[Netsmart Technologies]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:55.881348"
+    },
+    {
+      "name": "portco-profiler[Flexential]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 12.2,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:56.058190"
+    },
+    {
+      "name": "portco-profiler[Patriot Growth Insurance Services]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:56.060184"
+    },
+    {
+      "name": "portco-profiler[HES Facilities Management]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 9.36,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:56.345766"
+    },
+    {
+      "name": "portco-profiler[Rectangle Health]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:56.346710"
+    },
+    {
+      "name": "portco-profiler[Euna Solutions]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 16.52,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:59.003120"
+    },
+    {
+      "name": "portco-profiler[Rose Biosolutions]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:56:59.004255"
+    },
+    {
+      "name": "portco-profiler[MRI Software]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 11.87,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:01.306106"
+    },
+    {
+      "name": "portco-profiler[Sectigo]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:01.308155"
+    },
+    {
+      "name": "portco-profiler[Netsmart Technologies]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 8.85,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:04.732050"
+    },
+    {
+      "name": "portco-profiler[Single Digits]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:04.734670"
+    },
+    {
+      "name": "portco-profiler[Rectangle Health]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 10.54,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:06.889787"
+    },
+    {
+      "name": "portco-profiler[Togetherwork]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:06.892018"
+    },
+    {
+      "name": "portco-profiler[Rose Biosolutions]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 9.22,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:08.227338"
+    },
+    {
+      "name": "portco-profiler[Valet Living]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:08.229591"
+    },
+    {
+      "name": "portco-profiler[Patriot Growth Insurance Services]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 12.24,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:08.303153"
+    },
+    {
+      "name": "portco-profiler[eClinical Solutions]",
+      "stage": 2,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:08.304534"
+    },
+    {
+      "name": "portco-profiler[Single Digits]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 6.95,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:11.687900"
+    },
+    {
+      "name": "portco-profiler[Sectigo]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 11.82,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:13.129157"
+    },
+    {
+      "name": "portco-profiler[Togetherwork]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 7.17,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:14.062556"
+    },
+    {
+      "name": "portco-profiler[Valet Living]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 9.46,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:17.691318"
+    },
+    {
+      "name": "portco-profiler[eClinical Solutions]",
+      "stage": 2,
+      "status": "done",
+      "duration_s": 11.73,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:20.033483"
+    },
+    {
+      "name": "approximator[American Residential Services]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:20.039884"
+    },
+    {
+      "name": "approximator[Aras]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:20.039364"
+    },
+    {
+      "name": "approximator[Access]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:20.039642"
+    },
+    {
+      "name": "approximator[Doxim]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:20.041589"
+    },
+    {
+      "name": "approximator[Daxko]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:57:20.048286"
+    },
+    {
+      "name": "approximator[American Residential Services]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 57.16,
+      "note": "",
+      "timestamp": "2026-06-19T21:58:17.193644"
+    },
+    {
+      "name": "approximator[Atlas Technical Consultants]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:58:17.195333"
+    },
+    {
+      "name": "approximator[Access]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 58.98,
+      "note": "",
+      "timestamp": "2026-06-19T21:58:19.021869"
+    },
+    {
+      "name": "approximator[Clinical Ink]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:58:19.024222"
+    },
+    {
+      "name": "approximator[Doxim]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 64.75,
+      "note": "",
+      "timestamp": "2026-06-19T21:58:24.785172"
+    },
+    {
+      "name": "approximator[Egnyte]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:58:24.786572"
+    },
+    {
+      "name": "approximator[Aras]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 64.92,
+      "note": "",
+      "timestamp": "2026-06-19T21:58:24.962118"
+    },
+    {
+      "name": "approximator[Far Niente]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:58:24.963695"
+    },
+    {
+      "name": "approximator[Daxko]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 68.92,
+      "note": "",
+      "timestamp": "2026-06-19T21:58:28.961739"
+    },
+    {
+      "name": "approximator[Insurity]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:58:28.963342"
+    },
+    {
+      "name": "approximator[Atlas Technical Consultants]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 49.05,
+      "note": "",
+      "timestamp": "2026-06-19T21:59:06.248733"
+    },
+    {
+      "name": "approximator[Flexential]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:59:06.250500"
+    },
+    {
+      "name": "approximator[Clinical Ink]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 59.5,
+      "note": "",
+      "timestamp": "2026-06-19T21:59:18.523899"
+    },
+    {
+      "name": "approximator[HES Facilities Management]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:59:18.528021"
+    },
+    {
+      "name": "approximator[Insurity]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 58.54,
+      "note": "",
+      "timestamp": "2026-06-19T21:59:27.499146"
+    },
+    {
+      "name": "approximator[Euna Solutions]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:59:27.502246"
+    },
+    {
+      "name": "approximator[Far Niente]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 62.69,
+      "note": "",
+      "timestamp": "2026-06-19T21:59:27.655828"
+    },
+    {
+      "name": "approximator[MRI Software]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:59:27.657722"
+    },
+    {
+      "name": "approximator[Egnyte]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 68.75,
+      "note": "",
+      "timestamp": "2026-06-19T21:59:33.534964"
+    },
+    {
+      "name": "approximator[Netsmart Technologies]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T21:59:33.536318"
+    },
+    {
+      "name": "approximator[Flexential]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 59.93,
+      "note": "",
+      "timestamp": "2026-06-19T22:00:06.181510"
+    },
+    {
+      "name": "approximator[Rectangle Health]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:00:06.183213"
+    },
+    {
+      "name": "approximator[HES Facilities Management]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 62.15,
+      "note": "",
+      "timestamp": "2026-06-19T22:00:20.672875"
+    },
+    {
+      "name": "approximator[Rose Biosolutions]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:00:20.674625"
+    },
+    {
+      "name": "approximator[Euna Solutions]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 62.3,
+      "note": "",
+      "timestamp": "2026-06-19T22:00:29.797575"
+    },
+    {
+      "name": "approximator[Patriot Growth Insurance Services]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:00:29.798600"
+    },
+    {
+      "name": "approximator[MRI Software]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 68.0,
+      "note": "",
+      "timestamp": "2026-06-19T22:00:35.660518"
+    },
+    {
+      "name": "approximator[Single Digits]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:00:35.663696"
+    },
+    {
+      "name": "approximator[Netsmart Technologies]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 65.44,
+      "note": "",
+      "timestamp": "2026-06-19T22:00:38.980819"
+    },
+    {
+      "name": "approximator[Sectigo]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:00:38.984578"
+    },
+    {
+      "name": "approximator[Rectangle Health]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 54.58,
+      "note": "",
+      "timestamp": "2026-06-19T22:01:00.765468"
+    },
+    {
+      "name": "approximator[Togetherwork]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:01:00.767303"
+    },
+    {
+      "name": "approximator[Patriot Growth Insurance Services]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 58.83,
+      "note": "",
+      "timestamp": "2026-06-19T22:01:28.627998"
+    },
+    {
+      "name": "approximator[Valet Living]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:01:28.631189"
+    },
+    {
+      "name": "approximator[Single Digits]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 55.21,
+      "note": "",
+      "timestamp": "2026-06-19T22:01:30.871529"
+    },
+    {
+      "name": "approximator[eClinical Solutions]",
+      "stage": 3,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:01:30.875058"
+    },
+    {
+      "name": "approximator[Rose Biosolutions]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 73.3,
+      "note": "",
+      "timestamp": "2026-06-19T22:01:33.977517"
+    },
+    {
+      "name": "approximator[Sectigo]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 60.52,
+      "note": "",
+      "timestamp": "2026-06-19T22:01:39.504507"
+    },
+    {
+      "name": "approximator[Togetherwork]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 55.93,
+      "note": "",
+      "timestamp": "2026-06-19T22:01:56.701481"
+    },
+    {
+      "name": "approximator[Valet Living]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 52.63,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:21.263222"
+    },
+    {
+      "name": "approximator[eClinical Solutions]",
+      "stage": 3,
+      "status": "done",
+      "duration_s": 61.96,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:32.837583"
+    },
+    {
+      "name": "source-typer[Firm Profile]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:32.844391"
+    },
+    {
+      "name": "source-typer[Access]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:32.846498"
+    },
+    {
+      "name": "source-typer[Daxko]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:32.852712"
+    },
+    {
+      "name": "source-typer[Aras]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:32.852513"
+    },
+    {
+      "name": "source-typer[American Residential Services]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:32.852213"
+    },
+    {
+      "name": "source-typer[Access]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 4.52,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:37.367324"
+    },
+    {
+      "name": "source-typer[Doxim]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:37.369528"
+    },
+    {
+      "name": "source-typer[Daxko]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 5.74,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:38.579976"
+    },
+    {
+      "name": "source-typer[Atlas Technical Consultants]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:38.583743"
+    },
+    {
+      "name": "source-typer[American Residential Services]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 6.0,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:38.846884"
+    },
+    {
+      "name": "source-typer[Clinical Ink]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:38.849332"
+    },
+    {
+      "name": "source-typer[Aras]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 9.39,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:42.234691"
+    },
+    {
+      "name": "source-typer[Egnyte]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:42.238912"
+    },
+    {
+      "name": "source-typer[Doxim]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 5.66,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:43.026614"
+    },
+    {
+      "name": "source-typer[Far Niente]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:43.030212"
+    },
+    {
+      "name": "source-typer[Atlas Technical Consultants]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 8.37,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:46.957715"
+    },
+    {
+      "name": "source-typer[Insurity]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:46.961334"
+    },
+    {
+      "name": "source-typer[Far Niente]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 7.11,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:50.136046"
+    },
+    {
+      "name": "source-typer[Flexential]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:50.139521"
+    },
+    {
+      "name": "source-typer[Clinical Ink]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 13.35,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:52.194527"
+    },
+    {
+      "name": "source-typer[HES Facilities Management]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:52.196645"
+    },
+    {
+      "name": "source-typer[Egnyte]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 10.55,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:52.783530"
+    },
+    {
+      "name": "source-typer[Euna Solutions]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:52.786471"
+    },
+    {
+      "name": "source-typer[Insurity]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 6.78,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:53.740626"
+    },
+    {
+      "name": "source-typer[MRI Software]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:53.743797"
+    },
+    {
+      "name": "source-typer[Flexential]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 6.99,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:57.126242"
+    },
+    {
+      "name": "source-typer[Netsmart Technologies]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:02:57.129727"
+    },
+    {
+      "name": "source-typer[MRI Software]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 9.12,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:02.868019"
+    },
+    {
+      "name": "source-typer[Rectangle Health]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:02.870083"
+    },
+    {
+      "name": "source-typer[HES Facilities Management]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 10.76,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:02.954809"
+    },
+    {
+      "name": "source-typer[Rose Biosolutions]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:02.956682"
+    },
+    {
+      "name": "source-typer[Netsmart Technologies]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 6.36,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:03.492090"
+    },
+    {
+      "name": "source-typer[Patriot Growth Insurance Services]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:03.495615"
+    },
+    {
+      "name": "source-typer[Euna Solutions]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 11.91,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:04.696360"
+    },
+    {
+      "name": "source-typer[Single Digits]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:04.700968"
+    },
+    {
+      "name": "source-typer[Firm Profile]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 32.41,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:05.249164"
+    },
+    {
+      "name": "source-typer[Sectigo]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:05.253062"
+    },
+    {
+      "name": "source-typer[Rose Biosolutions]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 6.86,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:09.813144"
+    },
+    {
+      "name": "source-typer[Togetherwork]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:09.817101"
+    },
+    {
+      "name": "source-typer[Rectangle Health]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 7.17,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:10.043781"
+    },
+    {
+      "name": "source-typer[Valet Living]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:10.047463"
+    },
+    {
+      "name": "source-typer[Sectigo]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 7.62,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:12.872450"
+    },
+    {
+      "name": "source-typer[eClinical Solutions]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:12.876482"
+    },
+    {
+      "name": "source-typer[Togetherwork]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 5.39,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:15.206140"
+    },
+    {
+      "name": "source-typer[American Residential Services (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:15.208071"
+    },
+    {
+      "name": "source-typer[Valet Living]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 5.45,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:15.499271"
+    },
+    {
+      "name": "source-typer[Access (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:15.502383"
+    },
+    {
+      "name": "source-typer[Patriot Growth Insurance Services]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 13.01,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:16.503795"
+    },
+    {
+      "name": "source-typer[Doxim (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:16.508915"
+    },
+    {
+      "name": "source-typer[Single Digits]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 16.0,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:20.702279"
+    },
+    {
+      "name": "source-typer[Aras (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:20.705537"
+    },
+    {
+      "name": "source-typer[eClinical Solutions]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 10.75,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:23.624595"
+    },
+    {
+      "name": "source-typer[Daxko (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:03:23.628688"
+    },
+    {
+      "name": "source-typer[American Residential Services (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 47.33,
+      "note": "",
+      "timestamp": "2026-06-19T22:04:02.533618"
+    },
+    {
+      "name": "source-typer[Atlas Technical Consultants (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:04:02.536933"
+    },
+    {
+      "name": "source-typer[Doxim (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 56.12,
+      "note": "",
+      "timestamp": "2026-06-19T22:04:12.627704"
+    },
+    {
+      "name": "source-typer[Clinical Ink (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:04:12.632198"
+    },
+    {
+      "name": "source-typer[Access (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 59.86,
+      "note": "",
+      "timestamp": "2026-06-19T22:04:15.363627"
+    },
+    {
+      "name": "source-typer[Insurity (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:04:15.366055"
+    },
+    {
+      "name": "source-typer[Aras (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 55.58,
+      "note": "",
+      "timestamp": "2026-06-19T22:04:16.280470"
+    },
+    {
+      "name": "source-typer[Far Niente (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:04:16.285430"
+    },
+    {
+      "name": "source-typer[Daxko (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 62.37,
+      "note": "",
+      "timestamp": "2026-06-19T22:04:26.001568"
+    },
+    {
+      "name": "source-typer[Egnyte (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:04:26.004832"
+    },
+    {
+      "name": "source-typer[Atlas Technical Consultants (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 39.95,
+      "note": "",
+      "timestamp": "2026-06-19T22:04:42.487760"
+    },
+    {
+      "name": "source-typer[Flexential (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:04:42.490290"
+    },
+    {
+      "name": "source-typer[Insurity (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 52.49,
+      "note": "",
+      "timestamp": "2026-06-19T22:05:07.860155"
+    },
+    {
+      "name": "source-typer[HES Facilities Management (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:05:07.863633"
+    },
+    {
+      "name": "source-typer[Far Niente (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 58.24,
+      "note": "",
+      "timestamp": "2026-06-19T22:05:14.523315"
+    },
+    {
+      "name": "source-typer[Euna Solutions (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:05:14.527245"
+    },
+    {
+      "name": "source-typer[Clinical Ink (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 66.1,
+      "note": "",
+      "timestamp": "2026-06-19T22:05:18.729013"
+    },
+    {
+      "name": "source-typer[MRI Software (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:05:18.730783"
+    },
+    {
+      "name": "source-typer[Egnyte (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 62.13,
+      "note": "",
+      "timestamp": "2026-06-19T22:05:28.138027"
+    },
+    {
+      "name": "source-typer[Netsmart Technologies (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:05:28.143735"
+    },
+    {
+      "name": "source-typer[Flexential (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 52.52,
+      "note": "",
+      "timestamp": "2026-06-19T22:05:35.010083"
+    },
+    {
+      "name": "source-typer[Rectangle Health (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:05:35.012930"
+    },
+    {
+      "name": "source-typer[HES Facilities Management (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 61.75,
+      "note": "",
+      "timestamp": "2026-06-19T22:06:09.615802"
+    },
+    {
+      "name": "source-typer[Patriot Growth Insurance Services (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:06:09.619452"
+    },
+    {
+      "name": "source-typer[Euna Solutions (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 56.68,
+      "note": "",
+      "timestamp": "2026-06-19T22:06:11.203734"
+    },
+    {
+      "name": "source-typer[Single Digits (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:06:11.207109"
+    },
+    {
+      "name": "source-typer[Rectangle Health (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 46.47,
+      "note": "",
+      "timestamp": "2026-06-19T22:06:21.479404"
+    },
+    {
+      "name": "source-typer[Rose Biosolutions (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:06:21.483659"
+    },
+    {
+      "name": "source-typer[MRI Software (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 66.37,
+      "note": "",
+      "timestamp": "2026-06-19T22:06:25.096388"
+    },
+    {
+      "name": "source-typer[Sectigo (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:06:25.100824"
+    },
+    {
+      "name": "source-typer[Netsmart Technologies (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 59.56,
+      "note": "",
+      "timestamp": "2026-06-19T22:06:27.700001"
+    },
+    {
+      "name": "source-typer[Togetherwork (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:06:27.704620"
+    },
+    {
+      "name": "source-typer[Single Digits (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 46.55,
+      "note": "",
+      "timestamp": "2026-06-19T22:06:57.757667"
+    },
+    {
+      "name": "source-typer[Valet Living (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:06:57.762069"
+    },
+    {
+      "name": "source-typer[Patriot Growth Insurance Services (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 57.16,
+      "note": "",
+      "timestamp": "2026-06-19T22:07:06.780995"
+    },
+    {
+      "name": "source-typer[eClinical Solutions (estimates)]",
+      "stage": 4,
+      "status": "running",
+      "duration_s": null,
+      "note": "",
+      "timestamp": "2026-06-19T22:07:06.784044"
+    },
+    {
+      "name": "source-typer[Togetherwork (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 46.73,
+      "note": "",
+      "timestamp": "2026-06-19T22:07:14.438485"
+    },
+    {
+      "name": "source-typer[Sectigo (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 59.58,
+      "note": "",
+      "timestamp": "2026-06-19T22:07:24.682827"
+    },
+    {
+      "name": "source-typer[Rose Biosolutions (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 80.45,
+      "note": "",
+      "timestamp": "2026-06-19T22:07:41.935160"
+    },
+    {
+      "name": "source-typer[Valet Living (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 45.34,
+      "note": "",
+      "timestamp": "2026-06-19T22:07:43.099450"
+    },
+    {
+      "name": "source-typer[eClinical Solutions (estimates)]",
+      "stage": 4,
+      "status": "done",
+      "duration_s": 55.18,
+      "note": "",
+      "timestamp": "2026-06-19T22:08:01.961856"
+    }
+  ]
+}

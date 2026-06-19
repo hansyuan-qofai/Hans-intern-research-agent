@@ -1,0 +1,18 @@
+{
+  "cited": "Flexential is a leading hybrid IT infrastructure provider offering colocation, connectivity, cloud, and managed solutions across a national footprint [Source: Flexential.md — \"Flexential is a leading hybrid IT infrastructure provider with a national footprint offering expertise in colocation, connectivity, cloud, and managed solutions\"]. The company operates more than 40 data centers across 18 highly connected domestic markets, serving over 4,400 customers across industries including healthcare and SaaS [Source: Flexential.md — \"The company operates 40 data center facilities across 20 major domestic and international markets. Flexential serves 4,400 blue chip customers diversified across industries, geographies, and size with particular expertise in healthcare and SaaS\"]. GI Partners completed its initial acquisition of Flexential, then operating as Peak 10, in June 2014, acting as sole investor [Source: Flexential.md — \"Investment Dates: June 2014 / Status: Current / GI Role: Sole Investor\"]. In October 2024, Morgan Stanley Infrastructure Partners joined as a co-control investor alongside GI Partners, committing primary capital to fund continued platform expansion [Source: Flexential to Accelerate Expansion...md — \"MSIP will invest in the common equity of the company as a co-control investor alongside GI Partners\"]. Most recently, in August 2025, GI Partners closed an oversubscribed single-asset continuation vehicle and a concurrent investment from GI Data Infrastructure, bringing Flexential's total primary equity raised to approximately $1 billion [Source: GI Partners Closes Continuation Vehicle...md — \"Flexential has now raised approximately $1 billion of primary equity to fund the development of its data center pipeline\"]. The new capital targets accelerated development of next-generation, high-density data centers to meet rising demand from enterprise and AI customers in capacity-constrained markets [Source: GI Partners Closes Continuation Vehicle...md — \"The new capital will accelerate Flexential's development of next-generation data centers and strengthen its high-density colocation presence across the United States\"].",
+  "manifest": [
+    {
+      "identifier": "Flexential.md",
+      "source_category": "official"
+    },
+    {
+      "identifier": "Flexential to Accelerate Expansion and Growth with Strategic Investment from Morgan Stanley Infrastructure Partners and Continued Support from GI Partners.md",
+      "source_category": "official"
+    },
+    {
+      "identifier": "GI Partners Closes Continuation Vehicle and Strategic Investment from GI Data Infrastructure in Flexential.md",
+      "source_category": "official"
+    }
+  ],
+  "company_name": "Flexential"
+}

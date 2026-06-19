@@ -1,0 +1,10 @@
+{
+  "cited": "```json\n{\n  \"company_name\": \"Far Niente\",\n  \"paragraph\": \"Far Niente is a family-owned winery and vineyard company based in Napa Valley [Source: Far_Niente.md — \\\"Far Niente is a family-owned winery and vineyard company based in Napa Valley\\\"], operating two winery facilities and ten stand-alone vineyard properties across Napa and Sonoma [Source: Far_Niente.md — \\\"The company owns two winery facilities and ten stand-alone vineyard properties in Napa and Sonoma\\\"]. The company reaches customers through three distinct channels: national wholesale distribution, direct-to-trade sales in Northern California, and direct-to-consumer sales conducted online and through its visitor centers [Source: Far_Niente.md — \\\"Far Niente sells its wines in the national wholesale channel through a network of distributors, sells direct-to-trade in Northern California, and sells direct-to-consumers online and through its visitor centers\\\"]. GI Partners completed its acquisition of Far Niente in June 2016, serving as a co-lead investor in the transaction [Source: Far_Niente.md — \\\"Investment Date: June 2016 ... GI Role: Co-Lead Investor\\\"], and the investment remains active as of the date of this profile [Source: Far_Niente.md — \\\"Status: Current\\\"]. No additional details regarding fund attribution, post-acquisition operational developments, partnership activity, or leadership changes are available from the sources retrieved for this profile.\",\n  \"sources_used\": [\n    {\n      \"type\": \"portfolio_file\",\n      \"identifier\": \"Far_Niente.md\"\n    }\n  ],\n  \"tier_reached\": 1\n}\n```",
+  "manifest": [
+    {
+      "identifier": "Far_Niente.md",
+      "source_category": "official"
+    }
+  ],
+  "company_name": "Far Niente"
+}

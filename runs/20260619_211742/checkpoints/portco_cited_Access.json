@@ -1,0 +1,10 @@
+{
+  "cited": "Access is the largest privately held provider of records and information management services in North America [Source: Access.md — \"Access is the largest privately-held provider of records and information management services in North America\"]. The company delivers a complete suite of storage and related services, including inventory management, digital access solutions, secure destruction, and compliance services [Source: Access.md — \"a complete suite of storage and related services, such as inventory management, digital access solutions, secure destructions, and compliance services\"]. Access serves over 27,500 clients, with a focus on small- and medium-sized enterprises across an extensive footprint in the United States and a rapidly growing presence in Latin America [Source: Access.md — \"enable over 27,500 clients to harness the power of information. Access has an extensive footprint across the United States and a rapidly growing presence in Latin America, serving primarily small- and medium-sized enterprises within each of these markets\"]. GI Partners made its initial investment in September 2017 in a co-lead capacity alongside Berkshire Partners [Source: Access.md — \"Initial Investment Date: September 2017\" and \"GI Role: Co-lead Investor\"], and the investment remains active as of the time of this report [Source: Access.md — \"Status: Current\"]. The partnership between GI Partners, Berkshire Partners, and Access was announced publicly as a strategic partnership [Source: Access.md — \"Access and Berkshire Partners Announce Strategic Partnership with GI Partners\"].\n\n---\n\n**Sources Used**\n\n| Identifier | Type | Claims Supported |\n|---|---|---|\n| Access.md | portfolio_file | All claims in the paragraph |\n\n**Tier Reached:** 1",
+  "manifest": [
+    {
+      "identifier": "Access.md",
+      "source_category": "official"
+    }
+  ],
+  "company_name": "Access"
+}

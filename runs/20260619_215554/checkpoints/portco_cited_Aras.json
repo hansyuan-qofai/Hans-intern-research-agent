@@ -1,0 +1,10 @@
+{
+  "cited": "Aras is a cloud software platform provider focused on digital industrial applications, serving large enterprises across the automotive, aerospace and defense, high tech, and industrial sectors [Source: Aras.md — \"Aras provides a cloud software platform for digital industrial applications\"]. The company's platform spans the full product lifecycle, encompassing global product development, systems engineering, manufacturing, maintenance, and digital twins [Source: Aras.md — \"suite of digital solutions spanning the product lifecycle from global product development and systems engineering to manufacturing, maintenance, and digital twins\"]. Aras positions itself as a disruptive force in the industrial software market through a low-code platform that enables large enterprises to digitalize mission-critical processes and replace legacy systems [Source: Aras.md — \"Aras continues to disrupt the industrial software market with its low-code platform and suite of digital solutions\"]. GI Partners made an initial investment in Aras in April 2021, taking a majority investor role [Source: Aras.md — \"Initial Investment Date: April 2021\" and \"GI Role: Majority Investor\"]. The investment remains current as of the most recent available information [Source: Aras.md — \"Status: Current\"]. The transaction was announced as a significant growth investment by GI Partners [Source: Aras.md — \"Aras Announces Significant Growth Investment by GI Partners\"]. No fund designation is stated in the available source material, and no additional recent developments beyond the initial investment announcement are documented in the retrieved sources.",
+  "manifest": [
+    {
+      "identifier": "Aras.md",
+      "source_category": "official"
+    }
+  ],
+  "company_name": "Aras"
+}

@@ -1,0 +1,30 @@
+{
+  "cited": "```json\n{\n  \"company_name\": \"Patriot Growth Insurance Services\",\n  \"paragraph\": \"Patriot Growth Insurance Services is a growth-focused national insurance services firm that partners with employee benefits and property and casualty agencies across the United States [Source: Patriot_Growth_Insurance_Services.md — \"Patriot Growth Insurance Services is a growth-focused national insurance services firm that partners with employee benefits, and property and casualty agencies across the United States\"]. In its second year of operation, Patriot ranked among the top-40 largest insurance brokers in the United States as measured by Business Insurance Holdings [Source: Patriot_Growth_Insurance_Services.md — \"In its second year of operation, Patriot was ranked in the top-40 largest insurance brokers in the U.S. by Business Insurance Holdings\"]. As of October 2021, the firm operated more than 1,100 employees across 85 locations in 18 states, serving over 100,000 clients [Source: Patriot_Growth_Insurance_Services.md — \"With over 1,100 employees operating in 85 locations across 18 states and serving over 100,000 clients as of October 2021\"]. Patriot's collaborative model delivers resources and strategic support to its partner agencies, whose leaders retain a high degree of autonomy in their local markets [Source: Patriot_Growth_Insurance_Services.md — \"Patriot's collaborative model delivers resources and strategic support to its agencies, whose leaders continue to operate with a high degree of autonomy in their local markets\"]. GI Partners led a recapitalization of the firm in October 2021 in partnership with founder and CEO Matt Gardner and Summit Partners, with GI serving as lead investor [Source: Patriot_Growth_Insurance_Services.md — \"GI Partners Leads Recapitalization of Patriot Growth Insurance Services in Partnership with Founder and CEO Matt Gardner and Summit Partners\"; interpreted from: \"Initial Investment Date: October 2021 / GI Role: Lead Investor\"]. The investment remains current [Source: Patriot_Growth_Insurance_Services.md — \"Status: Current\"].\",\n  \"sources_used\": [\n    {\n      \"type\": \"portfolio_file\",\n      \"identifier\": \"Patriot_Growth_Insurance_Services.md\"\n    }\n  ],\n  \"tier_reached\": 1\n}\n```",
+  "manifest": [
+    {
+      "identifier": "Patriot_Growth_Insurance_Services.md",
+      "source_category": "official"
+    },
+    {
+      "identifier": "BusPatrol Announces Significant Strategic Growth Investment from GI Partners.md",
+      "source_category": "official"
+    },
+    {
+      "identifier": "Flexential to Accelerate Expansion and Growth with Strategic Investment from Morgan Stanley Infrastructure Partners and Continued Support from GI Partners.md",
+      "source_category": "official"
+    },
+    {
+      "identifier": "Sixth Street Joins GI Partners to Accelerate Growth at Blue Stream Fiber.md",
+      "source_category": "official"
+    },
+    {
+      "identifier": "Togetherwork to Accelerate Growth with Strategic Investment from Park Square Capital and Continued Support from GI Partners.md",
+      "source_category": "official"
+    },
+    {
+      "identifier": "eClinical Solutions Announces Growth Investment by GI Partners to Further Its Mission of Helping Bring Treatments to Patients Faster.md",
+      "source_category": "official"
+    }
+  ],
+  "company_name": "Patriot Growth Insurance Services"
+}

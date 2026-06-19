@@ -1,0 +1,6 @@
+{
+  "prose": "Insurity is a Hartford, Connecticut-based provider of core systems software to mid- and large-sized insurance carriers operating in the Property and Casualty commercial and specialty markets [Public Document] [High]. The company's product suite spans policy administration, ratings, billings, claims, and data analytics software, delivered across on-premise, hosted, and multi-tenant cloud deployment models [Public Document] [High]. Insurity serves a broad customer base that extends from top-20 insurers to small and regional commercial, personal, and specialty lines writers, as well as managing general agents [Public Document] [High]. GI Partners completed the acquisition of Insurity in July 2019, acting as lead investor, and the investment remains current [Public Document] [High]. A notable subsequent development is the announcement of a growth investment in Insurity from TA Associates [Public Inference] [Medium], indicating that Insurity has attracted additional institutional capital alongside GI Partners' continued ownership [Private Inference] [Low].",
+  "low_claims": [
+    "indicating that Insurity has attracted additional institutional capital alongside GI Partners' continued ownership [Private Inference] [Low]."
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "cited": "MRI Software, headquartered in Solon, OH, provides a suite of software solutions to the global commercial and residential real estate end markets [Source: MRI_Software.md — \"MRI Software provides a suite of software solutions to the global commercial and residential real estate end markets\"]. The company's SaaS platform supports real estate owners, operators, and occupiers across financial and investment management, property management, facilities and workplace management, tenant management, and payments [Source: MRI_Software.md — \"The company's SaaS solutions help real estate owners, operators, and occupiers manage day-to-day activities which encompass financial and investment management, property management, facilities and workplace management, tenant management, and payments\"]. MRI Software serves a large and diversified global customer base of over 52,000 clients and more than 4 million users [Source: MRI_Software.md — \"The company has a large and diversified global customer base of over 52,000 clients and more than 4 million users\"]. GI Partners first invested in MRI Software through Fund IV in June 2015, acting in a co-investor role, and the investment remained active through April 2021 [Source: MRI_Software.md — \"Investment Dates: June 2015 to April 2021 (Fund IV)\"]. In April 2021, GI Partners established a dedicated Mint SPV position in the company, which remains current [Source: MRI_Software.md — \"April 2021 (Mint SPV); Status: Current\"]. Notable milestones during the holding period include a strategic partnership announced with TA Associates and a separate investment received to accelerate innovation and global growth [Source: MRI_Software.md — interpreted from: \"MRI Software Receives Investment to Accelerate Innovation and Global Growth\" and \"MRI Software and GI Partners Announce Strategic Partnership with TA Associates\"].\n\n---\n\n**sources_used:**\n- `{ \"type\": \"portfolio_file\", \"identifier\": \"MRI_Software.md\" }`\n\n**tier_reached:** 1",
+  "manifest": [
+    {
+      "identifier": "MRI_Software.md",
+      "source_category": "official"
+    }
+  ],
+  "company_name": "MRI Software"
+}

@@ -1,0 +1,18 @@
+{
+  "cited": "```json\n{\n  \"company_name\": \"Rectangle Health\",\n  \"paragraph\": \"Rectangle Health is a leading provider of healthcare financial technology and patient engagement solutions, serving medical, dental, and specialty practices across the United States [Source: Rectangle_Health.md — \\\"Rectangle Health is a leading provider of healthcare financial technology and patient engagement solutions\\\"]. The company's platform empowers practices with secure technology designed to increase patient payments and streamline practice management and payment processing, thereby reducing administrative burden for healthcare providers [Source: Rectangle_Health.md — \\\"Rectangle empowers medical, dental, and specialty practices with seamless and secure technology to drive revenue by increasing patient payments and streamlining practice management and payment processing\\\"]. Founded in 1993, Rectangle Health has reliably processed billions of dollars in payments annually on behalf of thousands of healthcare providers [Source: Rectangle_Health.md — \\\"Since 1993, the company's innovative solutions have reduced administrative burden and rebalanced the ledger for its thousands of healthcare providers in the U.S., reliably processing billions of dollars in payments annually\\\"]. GI Partners made an initial investment in Rectangle Health in November 2021, serving as lead investor, and the investment remains current [Source: Rectangle_Health.md — \\\"Initial Investment Date: November 2021 / GI Role: Lead Investor / Status: Current\\\"]. The investment was accompanied by an announcement indicating GI Partners' intent to accelerate the company's growth [Source: Rectangle_Health.md — interpreted from: \\\"Rectangle Health Announces Investment from GI Partners to Accelerate Growth\\\"]. No fund-level designation is specified in the available source material.\",\n  \"sources_used\": [\n    {\n      \"type\": \"portfolio_file\",\n      \"identifier\": \"Rectangle_Health.md\"\n    }\n  ],\n  \"tier_reached\": 1\n}\n```",
+  "manifest": [
+    {
+      "identifier": "Rectangle_Health.md",
+      "source_category": "official"
+    },
+    {
+      "identifier": "GI Partners Launches UDLR Healthcare to Invest in Medical Outpatient Buildings.md",
+      "source_category": "official"
+    },
+    {
+      "identifier": "UDLR Healthcare Completes Acquisition of Thunderbird Medical Pavilion.md",
+      "source_category": "official"
+    }
+  ],
+  "company_name": "Rectangle Health"
+}

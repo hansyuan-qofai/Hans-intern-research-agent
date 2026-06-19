@@ -1,0 +1,10 @@
+{
+  "cited": "```json\n{\n  \"company_name\": \"Doxim\",\n  \"paragraph\": \"Doxim provides omnichannel customer communications management and engagement solutions to regulated markets, including financial services, healthcare, and utilities [Source: Doxim.md — \"Doxim provides omnichannel customer communications management and engagement solutions to regulated markets including financial, healthcare, and utilities\"]. The company serves over 2,500 clients, helping them transform their customer experience and strengthen engagement while improving service quality and operating margins [Source: Doxim.md — \"Doxim's products help over 2,500 clients transform their customer experience and strengthen engagement while improving service quality and operating margins\"]. Its product suite includes enterprise data management, omnichannel content distribution, CRM, and account opening solutions [Source: Doxim.md — \"Doxim's suite of offerings include enterprise data management, omni-channel content distribution, CRM, and account opening solutions\"]. GI Partners made its initial investment in Doxim in March 2018, acting as sole investor, and the investment remains current [Source: Doxim.md — \"Initial Investment Date: March 2018 / GI Role: Sole Investor / Status: Current\"]. The transaction took the form of a majority recapitalization from prior backer Strattam Capital to GI Partners [Source: Doxim.md — interpreted from: \"Doxim Announces Majority Recapitalization From Strattam Capital to GI Partners\"]. No additional recent developments, such as acquisitions, partnerships, or leadership changes, are present in the available sources.\",\n  \"sources_used\": [\n    {\n      \"type\": \"portfolio_file\",\n      \"identifier\": \"Doxim.md\"\n    }\n  ],\n  \"tier_reached\": 1\n}\n```",
+  "manifest": [
+    {
+      "identifier": "Doxim.md",
+      "source_category": "official"
+    }
+  ],
+  "company_name": "Doxim"
+}

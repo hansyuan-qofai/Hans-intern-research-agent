@@ -1,0 +1,18 @@
+{
+  "cited": "HES Facilities Management is a provider of essential facilities services to education institutions across the United States, offering janitorial, facilities management, and groundskeeping services to K-12 school districts and higher education institutions [Source: HES Facilities Management Announces Majority Investment from GI Partners.md — \"HES provides janitorial, facilities management, and groundskeeping services to education institutions nationwide\"]. Headquartered in Knoxville, Tennessee, the company operates in more than 30 states and has built its reputation on high service quality and deep expertise in the education market [Source: HES Facilities Management Announces Majority Investment from GI Partners.md — \"operating in more than 30 states. The Company is known for its high service quality and deep expertise in the education market\"]. HES was founded in 2020 and scaled under the leadership of Charlie Spencer as President and CEO and Buddy Helton as Chairman of the Board [Source: HES Facilities Management Announces Majority Investment from GI Partners.md — \"HES was founded in 2020 and scaled under the leadership of Charlie Spencer as President and CEO and Buddy Helton as Chairman of the Board\"]. GI Partners completed a majority investment in the company in March 2026, acting as sole investor, with the existing management team reinvesting and retaining significant ownership [Source: HES_Facilities_Management.md — \"Initial Investment Date: March 2026 / GI Role: Sole Investor\"] [Source: HES Facilities Management Announces Majority Investment from GI Partners.md — \"Buddy and Charlie, along with the broader management team, reinvesting and retaining significant ownership in the Company\"]. The investment closed on June 1, 2026, with GI Partners citing conviction in the education end market and the company's mission-critical service offering as key drivers of the transaction [Source: HES Facilities Management Announces Majority Investment from GI Partners.md — \"GI Partners' investment reflects its strong conviction in the education end market and its desire to partner with experienced, proven management teams providing mission-critical services\"]. GI Partners intends to support HES's expansion across K-12 and higher education and selectively into adjacent end markets [Source: HES Facilities Management Announces Majority Investment from GI Partners.md — \"expand across K-12 and higher education, and selectively into adjacent end markets\"].\n\n---\n\n**Sources Used**\n\n| Identifier | Type | Claims Supported |\n|---|---|---|\n| HES_Facilities_Management.md | portfolio_file | Investment date, GI role, status |\n| HES Facilities Management Announces Majority Investment from GI Partners.md | press_release | Core business description, geographic footprint, founding details, leadership, management reinvestment, investment rationale, growth strategy |\n\n**Tier Reached:** 1 (Tier 1 portfolio file found; Tier 2 press release included as supplementary source; Tier 3 not attempted)",
+  "manifest": [
+    {
+      "identifier": "HES_Facilities_Management.md",
+      "source_category": "official"
+    },
+    {
+      "identifier": "Bluepeak Receives Strategic Investment from Ares Management.md",
+      "source_category": "official"
+    },
+    {
+      "identifier": "HES Facilities Management Announces Majority Investment from GI Partners.md",
+      "source_category": "official"
+    }
+  ],
+  "company_name": "HES Facilities Management"
+}

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xargs ls)",
+      "Bash(python3 -c \"import anthropic; print\\('ok'\\)\")",
+      "mcp__visualize__show_widget"
+    ]
+  }
+}

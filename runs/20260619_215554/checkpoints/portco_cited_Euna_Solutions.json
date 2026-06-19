@@ -1,0 +1,18 @@
+{
+  "cited": "```json\n{\n  \"company_name\": \"Euna Solutions\",\n  \"paragraph\": \"Euna Solutions (formerly GTY Technology) provides modern cloud software solutions spanning budgeting, procurement, grants management, payment, and permitting to state and local governments across the United States and Canada [Source: Euna_Solutions.md — \\\"provides modern cloud software solutions, including budgeting, procurement, grants management, payment, and permitting solutions, to state and local governments\\\"]. The company serves more than 1,800 customers, helping public agencies complete and automate critical functions for their constituents [Source: Euna_Solutions.md — \\\"serves over 1,800 customers across the U.S. and Canada, and helps states, cities, and public agencies complete and automate critical functions for their constituents\\\"]. GI Partners led the acquisition of GTY Technology Holdings Inc., completing the merger in July 2022 [Source: Euna_Solutions.md — \\\"Initial Investment Date: July 2022\\\" and \\\"GI Role: Lead Investor\\\"], with the investment remaining current as of the most recent portfolio data available [Source: Euna_Solutions.md — \\\"Status: Current\\\"]. The transaction was preceded by a formal agreement between GTY Technology Holdings Inc. and GI Partners, as announced prior to closing [Source: Euna_Solutions.md — interpreted from: \\\"GTY Technology Holdings Inc. Enters Agreement to be Acquired by GI Partners\\\"]. No press releases in the available source materials address post-acquisition developments specific to Euna Solutions, and no additional detail regarding fund attribution or subsequent milestones is present in the retrieved sources.\",\n  \"sources_used\": [\n    {\n      \"type\": \"portfolio_file\",\n      \"identifier\": \"Euna_Solutions.md\"\n    }\n  ],\n  \"tier_reached\": 1\n}\n```",
+  "manifest": [
+    {
+      "identifier": "Euna_Solutions.md",
+      "source_category": "official"
+    },
+    {
+      "identifier": "GI Partners Completes Acquisition of the CDMO and Cell Solutions Businesses from Charles River Laboratories and forms Rose BioSolutions.md",
+      "source_category": "official"
+    },
+    {
+      "identifier": "eClinical Solutions Announces Growth Investment by GI Partners to Further Its Mission of Helping Bring Treatments to Patients Faster.md",
+      "source_category": "official"
+    }
+  ],
+  "company_name": "Euna Solutions"
+}

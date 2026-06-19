@@ -1,0 +1,204 @@
+[2026-06-19 21:55:54] Run started — firm: GI Partners | model: claude-sonnet-4-6
+[2026-06-19 21:55:54] Run directory: /Users/hansy/Desktop/Hans-intern-research-agent/runs/20260619_215554
+[2026-06-19 21:55:54] ═══ Stage 1: firm-profiler || portfolio-discoverer ═══
+[2026-06-19 21:55:54] START portfolio-discoverer
+[2026-06-19 21:55:54] START firm-profiler
+[2026-06-19 21:55:54] DONE  portfolio-discoverer (0.00s) — 23 companies
+[2026-06-19 21:56:30] DONE  firm-profiler (35.6s)
+[2026-06-19 21:56:30] Stage 1 complete — 23 companies discovered.
+[2026-06-19 21:56:30] ═══ Stage 2: portco-profiler × 23 ═══
+[2026-06-19 21:56:30] START portco-profiler[Access]
+[2026-06-19 21:56:30] START portco-profiler[American Residential Services]
+[2026-06-19 21:56:30] START portco-profiler[Atlas Technical Consultants]
+[2026-06-19 21:56:30] START portco-profiler[Clinical Ink]
+[2026-06-19 21:56:30] START portco-profiler[Aras]
+[2026-06-19 21:56:36] DONE  portco-profiler[Access] (6.1s)
+[2026-06-19 21:56:36] START portco-profiler[Daxko]
+[2026-06-19 21:56:36] DONE  portco-profiler[Aras] (6.4s)
+[2026-06-19 21:56:36] START portco-profiler[Doxim]
+[2026-06-19 21:56:37] DONE  portco-profiler[American Residential Services] (7.6s)
+[2026-06-19 21:56:37] START portco-profiler[Egnyte]
+[2026-06-19 21:56:42] DONE  portco-profiler[Daxko] (6.2s)
+[2026-06-19 21:56:42] START portco-profiler[Euna Solutions]
+[2026-06-19 21:56:42] DONE  portco-profiler[Doxim] (5.9s)
+[2026-06-19 21:56:42] START portco-profiler[Far Niente]
+[2026-06-19 21:56:43] DONE  portco-profiler[Atlas Technical Consultants] (13.6s)
+[2026-06-19 21:56:43] START portco-profiler[Flexential]
+[2026-06-19 21:56:46] DONE  portco-profiler[Clinical Ink] (16.8s)
+[2026-06-19 21:56:46] START portco-profiler[HES Facilities Management]
+[2026-06-19 21:56:48] DONE  portco-profiler[Egnyte] (10.7s)
+[2026-06-19 21:56:48] START portco-profiler[Insurity]
+[2026-06-19 21:56:49] DONE  portco-profiler[Far Niente] (6.9s)
+[2026-06-19 21:56:49] START portco-profiler[MRI Software]
+[2026-06-19 21:56:55] DONE  portco-profiler[Insurity] (7.4s)
+[2026-06-19 21:56:55] START portco-profiler[Netsmart Technologies]
+[2026-06-19 21:56:56] DONE  portco-profiler[Flexential] (12.2s)
+[2026-06-19 21:56:56] START portco-profiler[Patriot Growth Insurance Services]
+[2026-06-19 21:56:56] DONE  portco-profiler[HES Facilities Management] (9.4s)
+[2026-06-19 21:56:56] START portco-profiler[Rectangle Health]
+[2026-06-19 21:56:59] DONE  portco-profiler[Euna Solutions] (16.5s)
+[2026-06-19 21:56:59] START portco-profiler[Rose Biosolutions]
+[2026-06-19 21:57:01] DONE  portco-profiler[MRI Software] (11.9s)
+[2026-06-19 21:57:01] START portco-profiler[Sectigo]
+[2026-06-19 21:57:04] DONE  portco-profiler[Netsmart Technologies] (8.9s)
+[2026-06-19 21:57:04] START portco-profiler[Single Digits]
+[2026-06-19 21:57:06] DONE  portco-profiler[Rectangle Health] (10.5s)
+[2026-06-19 21:57:06] START portco-profiler[Togetherwork]
+[2026-06-19 21:57:08] DONE  portco-profiler[Rose Biosolutions] (9.2s)
+[2026-06-19 21:57:08] START portco-profiler[Valet Living]
+[2026-06-19 21:57:08] DONE  portco-profiler[Patriot Growth Insurance Services] (12.2s)
+[2026-06-19 21:57:08] START portco-profiler[eClinical Solutions]
+[2026-06-19 21:57:11] DONE  portco-profiler[Single Digits] (7.0s)
+[2026-06-19 21:57:13] DONE  portco-profiler[Sectigo] (11.8s)
+[2026-06-19 21:57:14] DONE  portco-profiler[Togetherwork] (7.2s)
+[2026-06-19 21:57:17] DONE  portco-profiler[Valet Living] (9.5s)
+[2026-06-19 21:57:20] DONE  portco-profiler[eClinical Solutions] (11.7s)
+[2026-06-19 21:57:20] Stage 2 complete.
+[2026-06-19 21:57:20] ═══ Stage 3: private-data-approximator × 23 ═══
+[2026-06-19 21:57:20] START approximator[Aras]
+[2026-06-19 21:57:20] START approximator[Access]
+[2026-06-19 21:57:20] START approximator[American Residential Services]
+[2026-06-19 21:57:20] START approximator[Doxim]
+[2026-06-19 21:57:20] START approximator[Daxko]
+[2026-06-19 21:58:17] DONE  approximator[American Residential Services] (57.2s)
+[2026-06-19 21:58:17] START approximator[Atlas Technical Consultants]
+[2026-06-19 21:58:19] DONE  approximator[Access] (59.0s)
+[2026-06-19 21:58:19] START approximator[Clinical Ink]
+[2026-06-19 21:58:24] DONE  approximator[Doxim] (64.7s)
+[2026-06-19 21:58:24] START approximator[Egnyte]
+[2026-06-19 21:58:24] DONE  approximator[Aras] (64.9s)
+[2026-06-19 21:58:24] START approximator[Far Niente]
+[2026-06-19 21:58:28] DONE  approximator[Daxko] (68.9s)
+[2026-06-19 21:58:28] START approximator[Insurity]
+[2026-06-19 21:59:06] DONE  approximator[Atlas Technical Consultants] (49.1s)
+[2026-06-19 21:59:06] START approximator[Flexential]
+[2026-06-19 21:59:18] DONE  approximator[Clinical Ink] (59.5s)
+[2026-06-19 21:59:18] START approximator[HES Facilities Management]
+[2026-06-19 21:59:27] DONE  approximator[Insurity] (58.5s)
+[2026-06-19 21:59:27] START approximator[Euna Solutions]
+[2026-06-19 21:59:27] DONE  approximator[Far Niente] (62.7s)
+[2026-06-19 21:59:27] START approximator[MRI Software]
+[2026-06-19 21:59:33] DONE  approximator[Egnyte] (68.7s)
+[2026-06-19 21:59:33] START approximator[Netsmart Technologies]
+[2026-06-19 22:00:06] DONE  approximator[Flexential] (59.9s)
+[2026-06-19 22:00:06] START approximator[Rectangle Health]
+[2026-06-19 22:00:20] DONE  approximator[HES Facilities Management] (62.1s)
+[2026-06-19 22:00:20] START approximator[Rose Biosolutions]
+[2026-06-19 22:00:29] DONE  approximator[Euna Solutions] (62.3s)
+[2026-06-19 22:00:29] START approximator[Patriot Growth Insurance Services]
+[2026-06-19 22:00:35] DONE  approximator[MRI Software] (68.0s)
+[2026-06-19 22:00:35] START approximator[Single Digits]
+[2026-06-19 22:00:38] DONE  approximator[Netsmart Technologies] (65.4s)
+[2026-06-19 22:00:38] START approximator[Sectigo]
+[2026-06-19 22:01:00] DONE  approximator[Rectangle Health] (54.6s)
+[2026-06-19 22:01:00] START approximator[Togetherwork]
+[2026-06-19 22:01:28] DONE  approximator[Patriot Growth Insurance Services] (58.8s)
+[2026-06-19 22:01:28] START approximator[Valet Living]
+[2026-06-19 22:01:30] DONE  approximator[Single Digits] (55.2s)
+[2026-06-19 22:01:30] START approximator[eClinical Solutions]
+[2026-06-19 22:01:33] DONE  approximator[Rose Biosolutions] (73.3s)
+[2026-06-19 22:01:39] DONE  approximator[Sectigo] (60.5s)
+[2026-06-19 22:01:56] DONE  approximator[Togetherwork] (55.9s)
+[2026-06-19 22:02:21] DONE  approximator[Valet Living] (52.6s)
+[2026-06-19 22:02:32] DONE  approximator[eClinical Solutions] (62.0s)
+[2026-06-19 22:02:32] Stage 3 complete.
+[2026-06-19 22:02:32] ═══ Stage 4: source-typer × 47 sections ═══
+[2026-06-19 22:02:32] START source-typer[Firm Profile]
+[2026-06-19 22:02:32] START source-typer[Access]
+[2026-06-19 22:02:32] START source-typer[American Residential Services]
+[2026-06-19 22:02:32] START source-typer[Aras]
+[2026-06-19 22:02:32] START source-typer[Daxko]
+[2026-06-19 22:02:37] DONE  source-typer[Access] (4.5s)
+[2026-06-19 22:02:37] START source-typer[Doxim]
+[2026-06-19 22:02:38] DONE  source-typer[Daxko] (5.7s)
+[2026-06-19 22:02:38] START source-typer[Atlas Technical Consultants]
+[2026-06-19 22:02:38] DONE  source-typer[American Residential Services] (6.0s)
+[2026-06-19 22:02:38] START source-typer[Clinical Ink]
+[2026-06-19 22:02:42] DONE  source-typer[Aras] (9.4s)
+[2026-06-19 22:02:42] START source-typer[Egnyte]
+[2026-06-19 22:02:43] DONE  source-typer[Doxim] (5.7s)
+[2026-06-19 22:02:43] START source-typer[Far Niente]
+[2026-06-19 22:02:46] DONE  source-typer[Atlas Technical Consultants] (8.4s)
+[2026-06-19 22:02:46] START source-typer[Insurity]
+[2026-06-19 22:02:50] DONE  source-typer[Far Niente] (7.1s)
+[2026-06-19 22:02:50] START source-typer[Flexential]
+[2026-06-19 22:02:52] DONE  source-typer[Clinical Ink] (13.3s)
+[2026-06-19 22:02:52] START source-typer[HES Facilities Management]
+[2026-06-19 22:02:52] DONE  source-typer[Egnyte] (10.5s)
+[2026-06-19 22:02:52] START source-typer[Euna Solutions]
+[2026-06-19 22:02:53] DONE  source-typer[Insurity] (6.8s)
+[2026-06-19 22:02:53] START source-typer[MRI Software]
+[2026-06-19 22:02:57] DONE  source-typer[Flexential] (7.0s)
+[2026-06-19 22:02:57] START source-typer[Netsmart Technologies]
+[2026-06-19 22:03:02] DONE  source-typer[MRI Software] (9.1s)
+[2026-06-19 22:03:02] START source-typer[Rectangle Health]
+[2026-06-19 22:03:02] DONE  source-typer[HES Facilities Management] (10.8s)
+[2026-06-19 22:03:02] START source-typer[Rose Biosolutions]
+[2026-06-19 22:03:03] DONE  source-typer[Netsmart Technologies] (6.4s)
+[2026-06-19 22:03:03] START source-typer[Patriot Growth Insurance Services]
+[2026-06-19 22:03:04] DONE  source-typer[Euna Solutions] (11.9s)
+[2026-06-19 22:03:04] START source-typer[Single Digits]
+[2026-06-19 22:03:05] DONE  source-typer[Firm Profile] (32.4s)
+[2026-06-19 22:03:05] START source-typer[Sectigo]
+[2026-06-19 22:03:09] DONE  source-typer[Rose Biosolutions] (6.9s)
+[2026-06-19 22:03:09] START source-typer[Togetherwork]
+[2026-06-19 22:03:10] DONE  source-typer[Rectangle Health] (7.2s)
+[2026-06-19 22:03:10] START source-typer[Valet Living]
+[2026-06-19 22:03:12] DONE  source-typer[Sectigo] (7.6s)
+[2026-06-19 22:03:12] START source-typer[eClinical Solutions]
+[2026-06-19 22:03:15] DONE  source-typer[Togetherwork] (5.4s)
+[2026-06-19 22:03:15] START source-typer[American Residential Services (estimates)]
+[2026-06-19 22:03:15] DONE  source-typer[Valet Living] (5.5s)
+[2026-06-19 22:03:15] START source-typer[Access (estimates)]
+[2026-06-19 22:03:16] DONE  source-typer[Patriot Growth Insurance Services] (13.0s)
+[2026-06-19 22:03:16] START source-typer[Doxim (estimates)]
+[2026-06-19 22:03:20] DONE  source-typer[Single Digits] (16.0s)
+[2026-06-19 22:03:20] START source-typer[Aras (estimates)]
+[2026-06-19 22:03:23] DONE  source-typer[eClinical Solutions] (10.7s)
+[2026-06-19 22:03:23] START source-typer[Daxko (estimates)]
+[2026-06-19 22:04:02] DONE  source-typer[American Residential Services (estimates)] (47.3s)
+[2026-06-19 22:04:02] START source-typer[Atlas Technical Consultants (estimates)]
+[2026-06-19 22:04:12] DONE  source-typer[Doxim (estimates)] (56.1s)
+[2026-06-19 22:04:12] START source-typer[Clinical Ink (estimates)]
+[2026-06-19 22:04:15] DONE  source-typer[Access (estimates)] (59.9s)
+[2026-06-19 22:04:15] START source-typer[Insurity (estimates)]
+[2026-06-19 22:04:16] DONE  source-typer[Aras (estimates)] (55.6s)
+[2026-06-19 22:04:16] START source-typer[Far Niente (estimates)]
+[2026-06-19 22:04:26] DONE  source-typer[Daxko (estimates)] (62.4s)
+[2026-06-19 22:04:26] START source-typer[Egnyte (estimates)]
+[2026-06-19 22:04:42] DONE  source-typer[Atlas Technical Consultants (estimates)] (40.0s)
+[2026-06-19 22:04:42] START source-typer[Flexential (estimates)]
+[2026-06-19 22:05:07] DONE  source-typer[Insurity (estimates)] (52.5s)
+[2026-06-19 22:05:07] START source-typer[HES Facilities Management (estimates)]
+[2026-06-19 22:05:14] DONE  source-typer[Far Niente (estimates)] (58.2s)
+[2026-06-19 22:05:14] START source-typer[Euna Solutions (estimates)]
+[2026-06-19 22:05:18] DONE  source-typer[Clinical Ink (estimates)] (66.1s)
+[2026-06-19 22:05:18] START source-typer[MRI Software (estimates)]
+[2026-06-19 22:05:28] DONE  source-typer[Egnyte (estimates)] (62.1s)
+[2026-06-19 22:05:28] START source-typer[Netsmart Technologies (estimates)]
+[2026-06-19 22:05:35] DONE  source-typer[Flexential (estimates)] (52.5s)
+[2026-06-19 22:05:35] START source-typer[Rectangle Health (estimates)]
+[2026-06-19 22:06:09] DONE  source-typer[HES Facilities Management (estimates)] (61.8s)
+[2026-06-19 22:06:09] START source-typer[Patriot Growth Insurance Services (estimates)]
+[2026-06-19 22:06:11] DONE  source-typer[Euna Solutions (estimates)] (56.7s)
+[2026-06-19 22:06:11] START source-typer[Single Digits (estimates)]
+[2026-06-19 22:06:21] DONE  source-typer[Rectangle Health (estimates)] (46.5s)
+[2026-06-19 22:06:21] START source-typer[Rose Biosolutions (estimates)]
+[2026-06-19 22:06:25] DONE  source-typer[MRI Software (estimates)] (66.4s)
+[2026-06-19 22:06:25] START source-typer[Sectigo (estimates)]
+[2026-06-19 22:06:27] DONE  source-typer[Netsmart Technologies (estimates)] (59.6s)
+[2026-06-19 22:06:27] START source-typer[Togetherwork (estimates)]
+[2026-06-19 22:06:57] DONE  source-typer[Single Digits (estimates)] (46.6s)
+[2026-06-19 22:06:57] START source-typer[Valet Living (estimates)]
+[2026-06-19 22:07:06] DONE  source-typer[Patriot Growth Insurance Services (estimates)] (57.2s)
+[2026-06-19 22:07:06] START source-typer[eClinical Solutions (estimates)]
+[2026-06-19 22:07:14] DONE  source-typer[Togetherwork (estimates)] (46.7s)
+[2026-06-19 22:07:24] DONE  source-typer[Sectigo (estimates)] (59.6s)
+[2026-06-19 22:07:41] DONE  source-typer[Rose Biosolutions (estimates)] (80.5s)
+[2026-06-19 22:07:43] DONE  source-typer[Valet Living (estimates)] (45.3s)
+[2026-06-19 22:08:01] DONE  source-typer[eClinical Solutions (estimates)] (55.2s)
+[2026-06-19 22:08:01] Stage 4 complete.
+[2026-06-19 22:08:01] Writing pre-scorer prose → /Users/hansy/Desktop/Hans-intern-research-agent/evals/pre_scorer_prose.md
+[2026-06-19 22:08:01] ═══ Extraction complete ═══
+[2026-06-19 22:08:01]   Pre-scorer prose → /Users/hansy/Desktop/Hans-intern-research-agent/evals/pre_scorer_prose.md
+[2026-06-19 22:08:01]   Run log          → /Users/hansy/Desktop/Hans-intern-research-agent/runs/20260619_215554/run.log
